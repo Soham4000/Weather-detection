@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:25:31.327043",
+  "generated_at": "2026-11-29T22:31:01.699055",
   "cities": [
     {
       "name": "Durgapur",
@@ -50,11 +50,11 @@
         }
       ],
       "current": {
-        "time": "2026-11-30T03:00:00",
+        "time": "2026-11-30T04:00:00",
         "temperature_c": 18.8,
         "humidity": 80,
-        "wind_speed": 7.5,
-        "pressure": 1005.0,
+        "wind_speed": 7.6,
+        "pressure": 1005.1,
         "precipitation_probability": 0
       }
     },
@@ -99,11 +99,11 @@
         }
       ],
       "current": {
-        "time": "2026-11-30T03:00:00",
-        "temperature_c": 18.2,
+        "time": "2026-11-30T04:00:00",
+        "temperature_c": 18.1,
         "humidity": 81,
-        "wind_speed": 6.6,
-        "pressure": 1003.9,
+        "wind_speed": 6.9,
+        "pressure": 1004.0,
         "precipitation_probability": 0
       }
     },
@@ -132,10 +132,10 @@
         }
       ],
       "current": {
-        "time": "2026-11-30T03:00:00",
+        "time": "2026-11-30T04:00:00",
         "temperature_c": 21.4,
-        "humidity": 82,
-        "wind_speed": 6.6,
+        "humidity": 81,
+        "wind_speed": 6.8,
         "pressure": 1015.5,
         "precipitation_probability": 0
       }
@@ -165,10 +165,10 @@
         }
       ],
       "current": {
-        "time": "2026-11-30T03:00:00",
+        "time": "2026-11-30T04:00:00",
         "temperature_c": 19.3,
-        "humidity": 83,
-        "wind_speed": 10.8,
+        "humidity": 82,
+        "wind_speed": 10.6,
         "pressure": 1013.1,
         "precipitation_probability": 0
       }
@@ -206,12 +206,12 @@
         }
       ],
       "current": {
-        "time": "2026-11-30T03:00:00",
+        "time": "2026-11-30T04:00:00",
         "temperature_c": 21.4,
         "humidity": 77,
-        "wind_speed": 8.3,
-        "pressure": 1011.0,
-        "precipitation_probability": 1
+        "wind_speed": 8.5,
+        "pressure": 1011.1,
+        "precipitation_probability": 3
       }
     }
   ]
