@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:10:45.489328",
+  "generated_at": "2026-11-29T12:15:43.583886",
   "cities": [
     {
       "name": "Durgapur",
@@ -35,10 +35,10 @@
       ],
       "current": {
         "time": "2026-11-29T17:00:00",
-        "temperature_c": 23.4,
-        "humidity": 73,
-        "wind_speed": 4.3,
-        "pressure": 1005.4,
+        "temperature_c": 23.1,
+        "humidity": 74,
+        "wind_speed": 4.4,
+        "pressure": 1005.5,
         "precipitation_probability": 0
       }
     },
@@ -76,10 +76,10 @@
       ],
       "current": {
         "time": "2026-11-29T17:00:00",
-        "temperature_c": 22.9,
-        "humidity": 71,
-        "wind_speed": 3.4,
-        "pressure": 1004.1,
+        "temperature_c": 22.6,
+        "humidity": 72,
+        "wind_speed": 3.8,
+        "pressure": 1004.2,
         "precipitation_probability": 0
       }
     },
@@ -133,10 +133,10 @@
       ],
       "current": {
         "time": "2026-11-29T17:00:00",
-        "temperature_c": 24.7,
-        "humidity": 72,
-        "wind_speed": 4.5,
-        "pressure": 1016.1,
+        "temperature_c": 24.5,
+        "humidity": 73,
+        "wind_speed": 4.8,
+        "pressure": 1016.2,
         "precipitation_probability": 0
       }
     },
@@ -190,10 +190,10 @@
       ],
       "current": {
         "time": "2026-11-29T17:00:00",
-        "temperature_c": 23.3,
-        "humidity": 72,
-        "wind_speed": 5.5,
-        "pressure": 1013.6,
+        "temperature_c": 23.1,
+        "humidity": 73,
+        "wind_speed": 5.7,
+        "pressure": 1013.7,
         "precipitation_probability": 0
       }
     },
@@ -239,10 +239,10 @@
       ],
       "current": {
         "time": "2026-11-29T17:00:00",
-        "temperature_c": 23.5,
-        "humidity": 72,
-        "wind_speed": 5.4,
-        "pressure": 1011.7,
+        "temperature_c": 23.3,
+        "humidity": 73,
+        "wind_speed": 5.8,
+        "pressure": 1011.8,
         "precipitation_probability": 0
       }
     }
