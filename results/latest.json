@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:55:42.558965",
+  "generated_at": "2026-12-04T13:01:20.959251",
   "cities": [
     {
       "name": "Durgapur",
@@ -13,16 +13,16 @@
           "start": "2026-12-04T04:00:00",
           "end": "2026-12-06T00:00:00",
           "duration_minutes": 2640,
-          "confidence_percent": 92.2,
+          "confidence_percent": 91.1,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
         "time": "2026-12-04T18:00:00",
-        "temperature_c": 20.4,
+        "temperature_c": 20.2,
         "humidity": 59,
-        "wind_speed": 2.3,
-        "pressure": 1002.5,
+        "wind_speed": 4.4,
+        "pressure": 1001.9,
         "precipitation_probability": 0
       }
     },
@@ -52,10 +52,10 @@
       ],
       "current": {
         "time": "2026-12-04T18:00:00",
-        "temperature_c": 19.9,
-        "humidity": 62,
-        "wind_speed": 5.4,
-        "pressure": 1001.0,
+        "temperature_c": 19.8,
+        "humidity": 60,
+        "wind_speed": 6.5,
+        "pressure": 1000.5,
         "precipitation_probability": 0
       }
     },
@@ -77,10 +77,10 @@
       ],
       "current": {
         "time": "2026-12-04T18:00:00",
-        "temperature_c": 21.3,
-        "humidity": 64,
-        "wind_speed": 2.5,
-        "pressure": 1013.5,
+        "temperature_c": 21.4,
+        "humidity": 62,
+        "wind_speed": 2.7,
+        "pressure": 1013.0,
         "precipitation_probability": 0
       }
     },
@@ -104,16 +104,16 @@
           "start": "2026-12-04T05:00:00",
           "end": "2026-12-06T00:00:00",
           "duration_minutes": 2580,
-          "confidence_percent": 94.2,
+          "confidence_percent": 92.5,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
         "time": "2026-12-04T18:00:00",
-        "temperature_c": 19.9,
-        "humidity": 61,
-        "wind_speed": 2.1,
-        "pressure": 1010.8,
+        "temperature_c": 20.1,
+        "humidity": 60,
+        "wind_speed": 2.4,
+        "pressure": 1010.3,
         "precipitation_probability": 0
       }
     },
@@ -129,16 +129,16 @@
           "start": "2026-12-04T00:00:00",
           "end": "2026-12-06T00:00:00",
           "duration_minutes": 2880,
-          "confidence_percent": 95.0,
+          "confidence_percent": 94.2,
           "confidence_label": "high confidence"
         }
       ],
       "current": {
         "time": "2026-12-04T18:00:00",
-        "temperature_c": 20.5,
+        "temperature_c": 20.6,
         "humidity": 69,
-        "wind_speed": 6.2,
-        "pressure": 1008.9,
+        "wind_speed": 6.1,
+        "pressure": 1008.4,
         "precipitation_probability": 0
       }
     }
