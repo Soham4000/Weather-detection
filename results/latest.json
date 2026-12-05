@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:15:57.809496",
+  "generated_at": "2026-12-05T07:20:47.838567",
   "cities": [
     {
       "name": "Durgapur",
@@ -11,10 +11,18 @@
         {
           "kind": "sunny",
           "start": "2026-12-05T00:00:00",
-          "end": "2026-12-07T00:00:00",
-          "duration_minutes": 2880,
-          "confidence_percent": 95.0,
+          "end": "2026-12-06T20:00:00",
+          "duration_minutes": 2640,
+          "confidence_percent": 94.6,
           "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-06T21:00:00",
+          "end": "2026-12-07T00:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 78.1,
+          "confidence_label": "moderate confidence"
         }
       ],
       "current": {
@@ -38,7 +46,7 @@
           "start": "2026-12-05T00:00:00",
           "end": "2026-12-07T00:00:00",
           "duration_minutes": 2880,
-          "confidence_percent": 95.0,
+          "confidence_percent": 93.0,
           "confidence_label": "high confidence"
         }
       ],
