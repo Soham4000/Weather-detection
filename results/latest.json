@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T22:25:34.955515",
+  "generated_at": "2026-12-07T22:31:01.489882",
   "cities": [
     {
       "name": "Durgapur",
@@ -18,10 +18,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-08T03:00:00",
-        "temperature_c": 18.0,
-        "humidity": 84,
-        "wind_speed": 9.9,
+        "time": "2026-12-08T04:00:00",
+        "temperature_c": 17.9,
+        "humidity": 83,
+        "wind_speed": 10.0,
         "pressure": 1000.1,
         "precipitation_probability": 0
       }
@@ -43,11 +43,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-08T03:00:00",
-        "temperature_c": 17.3,
+        "time": "2026-12-08T04:00:00",
+        "temperature_c": 17.2,
         "humidity": 85,
         "wind_speed": 10.4,
-        "pressure": 998.7,
+        "pressure": 998.8,
         "precipitation_probability": 0
       }
     },
@@ -68,10 +68,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-08T03:00:00",
+        "time": "2026-12-08T04:00:00",
         "temperature_c": 19.4,
-        "humidity": 88,
-        "wind_speed": 4.7,
+        "humidity": 87,
+        "wind_speed": 4.8,
         "pressure": 1011.0,
         "precipitation_probability": 0
       }
@@ -93,10 +93,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-08T03:00:00",
-        "temperature_c": 17.1,
-        "humidity": 86,
-        "wind_speed": 6.1,
+        "time": "2026-12-08T04:00:00",
+        "temperature_c": 17.0,
+        "humidity": 87,
+        "wind_speed": 6.3,
         "pressure": 1008.4,
         "precipitation_probability": 0
       }
@@ -118,10 +118,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-08T03:00:00",
-        "temperature_c": 18.0,
-        "humidity": 92,
-        "wind_speed": 6.0,
+        "time": "2026-12-08T04:00:00",
+        "temperature_c": 17.9,
+        "humidity": 91,
+        "wind_speed": 6.3,
         "pressure": 1006.6,
         "precipitation_probability": 0
       }
