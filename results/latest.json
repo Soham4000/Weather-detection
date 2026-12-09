@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:25:33.102306",
+  "generated_at": "2026-12-09T08:31:07.198331",
   "cities": [
     {
       "name": "Durgapur",
@@ -18,11 +18,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-09T13:00:00",
+        "time": "2026-12-09T14:00:00",
         "temperature_c": 26.0,
         "humidity": 38,
-        "wind_speed": 5.1,
-        "pressure": 1000.8,
+        "wind_speed": 4.8,
+        "pressure": 1000.7,
         "precipitation_probability": 0
       }
     },
@@ -43,10 +43,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-09T13:00:00",
-        "temperature_c": 26.4,
-        "humidity": 35,
-        "wind_speed": 5.5,
+        "time": "2026-12-09T14:00:00",
+        "temperature_c": 26.5,
+        "humidity": 34,
+        "wind_speed": 5.9,
         "pressure": 999.3,
         "precipitation_probability": 0
       }
@@ -68,11 +68,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-09T13:00:00",
+        "time": "2026-12-09T14:00:00",
         "temperature_c": 27.2,
-        "humidity": 39,
-        "wind_speed": 4.8,
-        "pressure": 1011.6,
+        "humidity": 38,
+        "wind_speed": 4.5,
+        "pressure": 1011.4,
         "precipitation_probability": 0
       }
     },
@@ -93,11 +93,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-09T13:00:00",
+        "time": "2026-12-09T14:00:00",
         "temperature_c": 26.9,
-        "humidity": 34,
-        "wind_speed": 5.9,
-        "pressure": 1009.1,
+        "humidity": 33,
+        "wind_speed": 6.3,
+        "pressure": 1008.9,
         "precipitation_probability": 0
       }
     },
@@ -118,11 +118,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-09T13:00:00",
+        "time": "2026-12-09T14:00:00",
         "temperature_c": 27.4,
         "humidity": 39,
-        "wind_speed": 8.7,
-        "pressure": 1007.2,
+        "wind_speed": 8.3,
+        "pressure": 1007.0,
         "precipitation_probability": 0
       }
     }
