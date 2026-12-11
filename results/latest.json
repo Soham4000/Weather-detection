@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:15:49.851491",
+  "generated_at": "2026-12-11T23:20:39.241532",
   "cities": [
     {
       "name": "Durgapur",
@@ -12,15 +12,15 @@
           "start": "2026-12-12T22:00:00",
           "end": "2026-12-13T01:00:00",
           "duration_minutes": 180,
-          "confidence_percent": 57.6,
+          "confidence_percent": 59.2,
           "confidence_label": "low confidence"
         },
         {
           "kind": "rain",
           "start": "2026-12-13T06:00:00",
-          "end": "2026-12-13T19:00:00",
-          "duration_minutes": 780,
-          "confidence_percent": 55.1,
+          "end": "2026-12-13T18:00:00",
+          "duration_minutes": 720,
+          "confidence_percent": 54.4,
           "confidence_label": "low confidence"
         }
       ],
@@ -59,9 +59,17 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T06:00:00",
+          "start": "2026-12-12T22:00:00",
+          "end": "2026-12-13T01:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 44.9,
+          "confidence_label": "low confidence"
+        },
+        {
+          "kind": "rain",
+          "start": "2026-12-13T04:00:00",
           "end": "2026-12-13T18:00:00",
-          "duration_minutes": 720,
+          "duration_minutes": 840,
           "confidence_percent": 52.2,
           "confidence_label": "low confidence"
         }
@@ -117,10 +125,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T16:00:00",
+          "start": "2026-12-13T15:00:00",
           "end": "2026-12-14T00:00:00",
-          "duration_minutes": 480,
-          "confidence_percent": 51.3,
+          "duration_minutes": 540,
+          "confidence_percent": 52.0,
           "confidence_label": "low confidence"
         }
       ],
@@ -183,26 +191,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-12T23:00:00",
-          "end": "2026-12-13T01:00:00",
-          "duration_minutes": 120,
-          "confidence_percent": 46.0,
-          "confidence_label": "low confidence"
-        },
-        {
-          "kind": "rain",
-          "start": "2026-12-13T11:00:00",
-          "end": "2026-12-13T12:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 46.5,
-          "confidence_label": "low confidence"
-        },
-        {
-          "kind": "rain",
-          "start": "2026-12-13T15:00:00",
+          "start": "2026-12-13T13:00:00",
           "end": "2026-12-13T20:00:00",
-          "duration_minutes": 300,
-          "confidence_percent": 50.9,
+          "duration_minutes": 420,
+          "confidence_percent": 51.7,
           "confidence_label": "low confidence"
         }
       ],
@@ -257,10 +249,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T15:00:00",
+          "start": "2026-12-13T14:00:00",
           "end": "2026-12-14T00:00:00",
-          "duration_minutes": 540,
-          "confidence_percent": 49.7,
+          "duration_minutes": 600,
+          "confidence_percent": 52.1,
           "confidence_label": "low confidence"
         }
       ],
