@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T18:50:39.638795",
+  "generated_at": "2026-12-11T18:55:30.868444",
   "cities": [
     {
       "name": "Durgapur",
@@ -20,8 +20,8 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T19:00:00",
-          "duration_minutes": 2580,
+          "end": "2026-12-12T20:00:00",
+          "duration_minutes": 2640,
           "confidence_percent": 94.3,
           "confidence_label": "high confidence"
         }
@@ -47,7 +47,7 @@
           "start": "2026-12-11T00:00:00",
           "end": "2026-12-12T19:00:00",
           "duration_minutes": 2580,
-          "confidence_percent": 91.5,
+          "confidence_percent": 91.7,
           "confidence_label": "high confidence"
         },
         {
@@ -55,7 +55,7 @@
           "start": "2026-12-12T21:00:00",
           "end": "2026-12-12T22:00:00",
           "duration_minutes": 60,
-          "confidence_percent": 91.0,
+          "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         }
       ],
@@ -78,17 +78,9 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T07:00:00",
-          "duration_minutes": 1860,
-          "confidence_percent": 95.0,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-12T09:00:00",
           "end": "2026-12-12T12:00:00",
-          "duration_minutes": 180,
-          "confidence_percent": 80.7,
+          "duration_minutes": 2160,
+          "confidence_percent": 93.9,
           "confidence_label": "high confidence"
         },
         {
@@ -96,7 +88,7 @@
           "start": "2026-12-12T13:00:00",
           "end": "2026-12-13T00:00:00",
           "duration_minutes": 660,
-          "confidence_percent": 89.3,
+          "confidence_percent": 85.1,
           "confidence_label": "high confidence"
         }
       ],
@@ -130,7 +122,7 @@
           "start": "2026-12-11T00:00:00",
           "end": "2026-12-12T22:00:00",
           "duration_minutes": 2760,
-          "confidence_percent": 94.0,
+          "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         }
       ],
@@ -163,7 +155,7 @@
           "start": "2026-12-12T10:00:00",
           "end": "2026-12-13T00:00:00",
           "duration_minutes": 840,
-          "confidence_percent": 93.2,
+          "confidence_percent": 92.0,
           "confidence_label": "high confidence"
         }
       ],
