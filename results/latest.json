@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:05:32.995721",
+  "generated_at": "2026-12-11T01:10:52.018354",
   "cities": [
     {
       "name": "Durgapur",
@@ -13,7 +13,7 @@
           "start": "2026-12-11T00:00:00",
           "end": "2026-12-12T19:00:00",
           "duration_minutes": 2580,
-          "confidence_percent": 91.2,
+          "confidence_percent": 93.1,
           "confidence_label": "high confidence"
         },
         {
@@ -44,17 +44,9 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T15:00:00",
-          "duration_minutes": 2340,
-          "confidence_percent": 90.5,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-12T16:00:00",
           "end": "2026-12-12T18:00:00",
-          "duration_minutes": 120,
-          "confidence_percent": 80.0,
+          "duration_minutes": 2520,
+          "confidence_percent": 93.0,
           "confidence_label": "high confidence"
         },
         {
@@ -62,7 +54,7 @@
           "start": "2026-12-12T21:00:00",
           "end": "2026-12-13T00:00:00",
           "duration_minutes": 180,
-          "confidence_percent": 92.1,
+          "confidence_percent": 94.4,
           "confidence_label": "high confidence"
         }
       ],
@@ -85,8 +77,8 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T03:00:00",
-          "duration_minutes": 1620,
+          "end": "2026-12-12T05:00:00",
+          "duration_minutes": 1740,
           "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         },
@@ -95,7 +87,7 @@
           "start": "2026-12-12T13:00:00",
           "end": "2026-12-13T00:00:00",
           "duration_minutes": 660,
-          "confidence_percent": 88.7,
+          "confidence_percent": 87.3,
           "confidence_label": "high confidence"
         }
       ],
@@ -127,18 +119,10 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T09:00:00",
-          "duration_minutes": 1980,
-          "confidence_percent": 94.7,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-12T10:00:00",
           "end": "2026-12-12T20:00:00",
-          "duration_minutes": 600,
-          "confidence_percent": 78.6,
-          "confidence_label": "moderate confidence"
+          "duration_minutes": 2640,
+          "confidence_percent": 91.8,
+          "confidence_label": "high confidence"
         }
       ],
       "current": {
@@ -160,17 +144,17 @@
         {
           "kind": "sunny",
           "start": "2026-12-11T00:00:00",
-          "end": "2026-12-12T04:00:00",
-          "duration_minutes": 1680,
+          "end": "2026-12-12T06:00:00",
+          "duration_minutes": 1800,
           "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-12T10:00:00",
+          "start": "2026-12-12T09:00:00",
           "end": "2026-12-13T00:00:00",
-          "duration_minutes": 840,
-          "confidence_percent": 88.3,
+          "duration_minutes": 900,
+          "confidence_percent": 87.8,
           "confidence_label": "high confidence"
         }
       ],
