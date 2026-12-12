@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:01:19.526883",
+  "generated_at": "2026-12-12T19:05:28.275033",
   "cities": [
     {
       "name": "Durgapur",
@@ -35,10 +35,10 @@
         },
         {
           "kind": "sunny",
-          "start": "2026-12-13T18:00:00",
+          "start": "2026-12-13T19:00:00",
           "end": "2026-12-15T00:00:00",
-          "duration_minutes": 1800,
-          "confidence_percent": 94.1,
+          "duration_minutes": 1740,
+          "confidence_percent": 95.0,
           "confidence_label": "high confidence"
         }
       ],
@@ -77,10 +77,10 @@
         },
         {
           "kind": "sunny",
-          "start": "2026-12-13T13:00:00",
-          "end": "2026-12-13T14:00:00",
+          "start": "2026-12-13T14:00:00",
+          "end": "2026-12-13T15:00:00",
           "duration_minutes": 60,
-          "confidence_percent": 74.0,
+          "confidence_percent": 78.0,
           "confidence_label": "moderate confidence"
         },
         {
@@ -194,17 +194,9 @@
         {
           "kind": "sunny",
           "start": "2026-12-13T12:00:00",
-          "end": "2026-12-13T13:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 77.0,
-          "confidence_label": "moderate confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-13T17:00:00",
-          "end": "2026-12-13T18:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 72.0,
+          "end": "2026-12-13T16:00:00",
+          "duration_minutes": 240,
+          "confidence_percent": 76.6,
           "confidence_label": "moderate confidence"
         },
         {
@@ -229,7 +221,7 @@
         "temperature_c": 21.6,
         "humidity": 88,
         "wind_speed": 9.2,
-        "pressure": 1008.8,
+        "pressure": 1008.4,
         "precipitation_probability": 53
       }
     },
@@ -259,18 +251,10 @@
         },
         {
           "kind": "sunny",
-          "start": "2026-12-13T16:00:00",
-          "end": "2026-12-13T17:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 91.0,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-14T01:00:00",
+          "start": "2026-12-13T23:00:00",
           "end": "2026-12-15T00:00:00",
-          "duration_minutes": 1380,
-          "confidence_percent": 94.5,
+          "duration_minutes": 1500,
+          "confidence_percent": 91.6,
           "confidence_label": "high confidence"
         }
       ],
@@ -279,7 +263,7 @@
         "temperature_c": 22.9,
         "humidity": 98,
         "wind_speed": 12.8,
-        "pressure": 1006.5,
+        "pressure": 1006.7,
         "precipitation_probability": 0
       }
     }
