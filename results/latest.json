@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T23:01:16.172697",
+  "generated_at": "2026-12-12T23:05:28.951003",
   "cities": [
     {
       "name": "Durgapur",
@@ -9,18 +9,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T00:00:00",
-          "end": "2026-12-13T02:00:00",
-          "duration_minutes": 120,
-          "confidence_percent": 49.5,
-          "confidence_label": "low confidence"
-        },
-        {
-          "kind": "rain",
           "start": "2026-12-13T04:00:00",
           "end": "2026-12-13T20:00:00",
           "duration_minutes": 960,
-          "confidence_percent": 58.1,
+          "confidence_percent": 57.8,
           "confidence_label": "low confidence"
         }
       ],
@@ -48,7 +40,7 @@
         "humidity": 95,
         "wind_speed": 9.1,
         "pressure": 998.6,
-        "precipitation_probability": 52
+        "precipitation_probability": 49
       }
     },
     {
@@ -62,7 +54,7 @@
           "start": "2026-12-13T04:00:00",
           "end": "2026-12-13T19:00:00",
           "duration_minutes": 900,
-          "confidence_percent": 56.5,
+          "confidence_percent": 56.6,
           "confidence_label": "low confidence"
         }
       ],
@@ -98,7 +90,7 @@
         "humidity": 91,
         "wind_speed": 6.0,
         "pressure": 996.9,
-        "precipitation_probability": 42
+        "precipitation_probability": 43
       }
     },
     {
@@ -167,14 +159,6 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T00:00:00",
-          "end": "2026-12-13T03:00:00",
-          "duration_minutes": 180,
-          "confidence_percent": 49.0,
-          "confidence_label": "low confidence"
-        },
-        {
-          "kind": "rain",
           "start": "2026-12-13T10:00:00",
           "end": "2026-12-13T22:00:00",
           "duration_minutes": 720,
@@ -222,7 +206,7 @@
         "humidity": 98,
         "wind_speed": 12.5,
         "pressure": 1006.6,
-        "precipitation_probability": 16
+        "precipitation_probability": 11
       }
     },
     {
