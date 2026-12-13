@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T10:45:39.742070",
+  "generated_at": "2026-12-13T10:50:38.803106",
   "cities": [
     {
       "name": "Durgapur",
@@ -12,7 +12,7 @@
           "start": "2026-12-13T04:00:00",
           "end": "2026-12-13T20:00:00",
           "duration_minutes": 960,
-          "confidence_percent": 49.5,
+          "confidence_percent": 52.9,
           "confidence_label": "low confidence"
         }
       ],
@@ -48,7 +48,7 @@
         "humidity": 84,
         "wind_speed": 9.7,
         "pressure": 996.9,
-        "precipitation_probability": 82
+        "precipitation_probability": 90
       }
     },
     {
@@ -62,8 +62,8 @@
           "start": "2026-12-13T04:00:00",
           "end": "2026-12-13T19:00:00",
           "duration_minutes": 900,
-          "confidence_percent": 60.6,
-          "confidence_label": "moderate confidence"
+          "confidence_percent": 58.9,
+          "confidence_label": "low confidence"
         }
       ],
       "sunny_windows": [
@@ -90,7 +90,7 @@
         "humidity": 85,
         "wind_speed": 14.0,
         "pressure": 996.1,
-        "precipitation_probability": 88
+        "precipitation_probability": 85
       }
     },
     {
@@ -102,9 +102,9 @@
         {
           "kind": "rain",
           "start": "2026-12-13T14:00:00",
-          "end": "2026-12-14T02:00:00",
-          "duration_minutes": 720,
-          "confidence_percent": 52.3,
+          "end": "2026-12-14T03:00:00",
+          "duration_minutes": 780,
+          "confidence_percent": 52.5,
           "confidence_label": "low confidence"
         }
       ],
@@ -156,7 +156,7 @@
         "humidity": 82,
         "wind_speed": 7.1,
         "pressure": 1008.4,
-        "precipitation_probability": 63
+        "precipitation_probability": 65
       }
     },
     {
@@ -167,10 +167,18 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T12:00:00",
+          "start": "2026-12-13T09:00:00",
+          "end": "2026-12-13T13:00:00",
+          "duration_minutes": 240,
+          "confidence_percent": 46.4,
+          "confidence_label": "low confidence"
+        },
+        {
+          "kind": "rain",
+          "start": "2026-12-13T16:00:00",
           "end": "2026-12-13T22:00:00",
-          "duration_minutes": 600,
-          "confidence_percent": 49.7,
+          "duration_minutes": 360,
+          "confidence_percent": 59.3,
           "confidence_label": "low confidence"
         }
       ],
@@ -214,7 +222,7 @@
         "humidity": 78,
         "wind_speed": 5.8,
         "pressure": 1005.6,
-        "precipitation_probability": 72
+        "precipitation_probability": 62
       }
     },
     {
@@ -225,10 +233,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-13T14:00:00",
+          "start": "2026-12-13T13:00:00",
           "end": "2026-12-14T01:00:00",
-          "duration_minutes": 660,
-          "confidence_percent": 56.3,
+          "duration_minutes": 720,
+          "confidence_percent": 56.2,
           "confidence_label": "low confidence"
         }
       ],
@@ -256,7 +264,7 @@
         "humidity": 71,
         "wind_speed": 5.2,
         "pressure": 1003.4,
-        "precipitation_probability": 73
+        "precipitation_probability": 70
       }
     }
   ]
