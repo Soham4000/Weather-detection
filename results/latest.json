@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:15:46.873992",
+  "generated_at": "2026-12-14T01:20:46.999854",
   "cities": [
     {
       "name": "Durgapur",
@@ -102,11 +102,11 @@
       "sunny_windows": [
         {
           "kind": "sunny",
-          "start": "2026-12-14T00:00:00",
+          "start": "2026-12-14T01:00:00",
           "end": "2026-12-14T04:00:00",
-          "duration_minutes": 240,
-          "confidence_percent": 79.4,
-          "confidence_label": "moderate confidence"
+          "duration_minutes": 180,
+          "confidence_percent": 83.1,
+          "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
