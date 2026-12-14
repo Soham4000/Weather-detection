@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T01:55:32.798069",
+  "generated_at": "2026-12-14T02:01:11.827784",
   "cities": [
     {
       "name": "Durgapur",
@@ -19,10 +19,10 @@
       ],
       "current": {
         "time": "2026-12-14T07:00:00",
-        "temperature_c": 17.8,
-        "humidity": 78,
-        "wind_speed": 9.2,
-        "pressure": 1001.7,
+        "temperature_c": 18.0,
+        "humidity": 77,
+        "wind_speed": 8.9,
+        "pressure": 1001.9,
         "precipitation_probability": 0
       }
     },
@@ -44,10 +44,10 @@
       ],
       "current": {
         "time": "2026-12-14T07:00:00",
-        "temperature_c": 16.5,
-        "humidity": 78,
-        "wind_speed": 9.9,
-        "pressure": 1000.4,
+        "temperature_c": 16.8,
+        "humidity": 77,
+        "wind_speed": 9.7,
+        "pressure": 1000.6,
         "precipitation_probability": 0
       }
     },
@@ -86,10 +86,10 @@
       ],
       "current": {
         "time": "2026-12-14T07:00:00",
-        "temperature_c": 19.7,
-        "humidity": 94,
-        "wind_speed": 9.1,
-        "pressure": 1012.1,
+        "temperature_c": 19.9,
+        "humidity": 93,
+        "wind_speed": 8.9,
+        "pressure": 1012.4,
         "precipitation_probability": 37
       }
     },
@@ -119,10 +119,10 @@
       ],
       "current": {
         "time": "2026-12-14T07:00:00",
-        "temperature_c": 20.0,
-        "humidity": 74,
-        "wind_speed": 13.4,
-        "pressure": 1009.8,
+        "temperature_c": 20.1,
+        "humidity": 73,
+        "wind_speed": 13.6,
+        "pressure": 1010.0,
         "precipitation_probability": 0
       }
     },
@@ -153,10 +153,10 @@
       ],
       "current": {
         "time": "2026-12-14T07:00:00",
-        "temperature_c": 20.9,
-        "humidity": 64,
-        "wind_speed": 14.5,
-        "pressure": 1008.0,
+        "temperature_c": 21.0,
+        "humidity": 61,
+        "wind_speed": 14.9,
+        "pressure": 1008.3,
         "precipitation_probability": 3
       }
     }
