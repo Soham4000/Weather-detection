@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T02:50:37.888535",
+  "generated_at": "2026-12-14T02:55:38.350600",
   "cities": [
     {
       "name": "Durgapur",
@@ -60,9 +60,17 @@
         {
           "kind": "rain",
           "start": "2026-12-14T00:00:00",
-          "end": "2026-12-14T07:00:00",
-          "duration_minutes": 420,
-          "confidence_percent": 50.4,
+          "end": "2026-12-14T05:00:00",
+          "duration_minutes": 300,
+          "confidence_percent": 50.0,
+          "confidence_label": "low confidence"
+        },
+        {
+          "kind": "rain",
+          "start": "2026-12-14T07:00:00",
+          "end": "2026-12-14T10:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 45.9,
           "confidence_label": "low confidence"
         }
       ],
@@ -90,7 +98,7 @@
         "humidity": 86,
         "wind_speed": 8.8,
         "pressure": 1013.2,
-        "precipitation_probability": 20
+        "precipitation_probability": 53
       }
     },
     {
@@ -98,7 +106,16 @@
       "country": "IN",
       "latitude": 23.2324,
       "longitude": 87.8615,
-      "rain_windows": [],
+      "rain_windows": [
+        {
+          "kind": "rain",
+          "start": "2026-12-14T01:00:00",
+          "end": "2026-12-14T04:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 47.4,
+          "confidence_label": "low confidence"
+        }
+      ],
       "sunny_windows": [
         {
           "kind": "sunny",
@@ -134,10 +151,10 @@
       "rain_windows": [
         {
           "kind": "rain",
-          "start": "2026-12-14T00:00:00",
+          "start": "2026-12-14T01:00:00",
           "end": "2026-12-14T04:00:00",
-          "duration_minutes": 240,
-          "confidence_percent": 49.3,
+          "duration_minutes": 180,
+          "confidence_percent": 47.6,
           "confidence_label": "low confidence"
         }
       ],
@@ -157,7 +174,7 @@
         "humidity": 58,
         "wind_speed": 15.3,
         "pressure": 1009.0,
-        "precipitation_probability": 2
+        "precipitation_probability": 24
       }
     }
   ]
