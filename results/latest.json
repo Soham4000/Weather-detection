@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T11:01:13.146282",
+  "generated_at": "2026-12-14T11:05:31.889626",
   "cities": [
     {
       "name": "Durgapur",
@@ -62,15 +62,7 @@
           "start": "2026-12-14T00:00:00",
           "end": "2026-12-14T05:00:00",
           "duration_minutes": 300,
-          "confidence_percent": 50.0,
-          "confidence_label": "low confidence"
-        },
-        {
-          "kind": "rain",
-          "start": "2026-12-14T07:00:00",
-          "end": "2026-12-14T10:00:00",
-          "duration_minutes": 180,
-          "confidence_percent": 45.9,
+          "confidence_percent": 51.2,
           "confidence_label": "low confidence"
         }
       ],
@@ -98,7 +90,7 @@
         "humidity": 59,
         "wind_speed": 3.8,
         "pressure": 1010.3,
-        "precipitation_probability": 1
+        "precipitation_probability": 0
       }
     },
     {
