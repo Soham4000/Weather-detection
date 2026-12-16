@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:25:38.434427",
+  "generated_at": "2026-12-16T16:31:00.543743",
   "cities": [
     {
       "name": "Durgapur",
@@ -18,10 +18,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-16T21:00:00",
-        "temperature_c": 13.6,
+        "time": "2026-12-16T22:00:00",
+        "temperature_c": 13.5,
         "humidity": 71,
-        "wind_speed": 4.8,
+        "wind_speed": 5.2,
         "pressure": 1004.0,
         "precipitation_probability": 0
       }
@@ -43,9 +43,9 @@
         }
       ],
       "current": {
-        "time": "2026-12-16T21:00:00",
-        "temperature_c": 13.3,
-        "humidity": 76,
+        "time": "2026-12-16T22:00:00",
+        "temperature_c": 13.2,
+        "humidity": 77,
         "wind_speed": 2.3,
         "pressure": 1002.6,
         "precipitation_probability": 0
@@ -76,10 +76,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-16T21:00:00",
-        "temperature_c": 16.4,
-        "humidity": 82,
-        "wind_speed": 0.8,
+        "time": "2026-12-16T22:00:00",
+        "temperature_c": 16.3,
+        "humidity": 83,
+        "wind_speed": 0.6,
         "pressure": 1015.3,
         "precipitation_probability": 0
       }
@@ -101,11 +101,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-16T21:00:00",
-        "temperature_c": 13.5,
-        "humidity": 67,
-        "wind_speed": 6.1,
-        "pressure": 1012.6,
+        "time": "2026-12-16T22:00:00",
+        "temperature_c": 13.4,
+        "humidity": 68,
+        "wind_speed": 6.3,
+        "pressure": 1012.5,
         "precipitation_probability": 0
       }
     },
@@ -134,10 +134,10 @@
         }
       ],
       "current": {
-        "time": "2026-12-16T21:00:00",
-        "temperature_c": 15.1,
+        "time": "2026-12-16T22:00:00",
+        "temperature_c": 15.0,
         "humidity": 79,
-        "wind_speed": 4.0,
+        "wind_speed": 3.8,
         "pressure": 1010.5,
         "precipitation_probability": 0
       }
