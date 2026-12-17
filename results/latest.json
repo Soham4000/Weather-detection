@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T01:10:46.651637",
+  "generated_at": "2026-12-17T01:16:11.472573",
   "cities": [
     {
       "name": "Durgapur",
@@ -11,34 +11,42 @@
         {
           "kind": "sunny",
           "start": "2026-12-17T00:00:00",
-          "end": "2026-12-18T02:00:00",
-          "duration_minutes": 1560,
-          "confidence_percent": 92.8,
+          "end": "2026-12-18T00:00:00",
+          "duration_minutes": 1440,
+          "confidence_percent": 92.5,
           "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T05:00:00",
-          "end": "2026-12-18T12:00:00",
-          "duration_minutes": 420,
-          "confidence_percent": 76.3,
+          "start": "2026-12-18T02:00:00",
+          "end": "2026-12-18T08:00:00",
+          "duration_minutes": 360,
+          "confidence_percent": 71.3,
           "confidence_label": "moderate confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T14:00:00",
+          "start": "2026-12-18T11:00:00",
+          "end": "2026-12-18T12:00:00",
+          "duration_minutes": 60,
+          "confidence_percent": 89.0,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T18:00:00",
           "end": "2026-12-19T00:00:00",
-          "duration_minutes": 600,
-          "confidence_percent": 75.4,
+          "duration_minutes": 360,
+          "confidence_percent": 78.4,
           "confidence_label": "moderate confidence"
         }
       ],
       "current": {
         "time": "2026-12-17T06:00:00",
-        "temperature_c": 10.8,
-        "humidity": 86,
-        "wind_speed": 6.1,
-        "pressure": 1003.6,
+        "temperature_c": 11.0,
+        "humidity": 85,
+        "wind_speed": 6.5,
+        "pressure": 1003.7,
         "precipitation_probability": 0
       }
     },
@@ -52,34 +60,42 @@
         {
           "kind": "sunny",
           "start": "2026-12-17T00:00:00",
-          "end": "2026-12-18T02:00:00",
-          "duration_minutes": 1560,
-          "confidence_percent": 88.7,
+          "end": "2026-12-18T00:00:00",
+          "duration_minutes": 1440,
+          "confidence_percent": 93.0,
           "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T07:00:00",
-          "end": "2026-12-18T12:00:00",
-          "duration_minutes": 300,
-          "confidence_percent": 80.4,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-18T17:00:00",
-          "end": "2026-12-19T00:00:00",
+          "start": "2026-12-18T01:00:00",
+          "end": "2026-12-18T08:00:00",
           "duration_minutes": 420,
-          "confidence_percent": 75.7,
+          "confidence_percent": 76.4,
           "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T10:00:00",
+          "end": "2026-12-18T12:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 71.0,
+          "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T19:00:00",
+          "end": "2026-12-18T23:00:00",
+          "duration_minutes": 240,
+          "confidence_percent": 85.0,
+          "confidence_label": "high confidence"
         }
       ],
       "current": {
         "time": "2026-12-17T06:00:00",
-        "temperature_c": 10.8,
-        "humidity": 87,
-        "wind_speed": 2.8,
-        "pressure": 1002.2,
+        "temperature_c": 11.1,
+        "humidity": 86,
+        "wind_speed": 3.7,
+        "pressure": 1002.4,
         "precipitation_probability": 0
       }
     },
@@ -95,24 +111,32 @@
           "start": "2026-12-17T00:00:00",
           "end": "2026-12-17T23:00:00",
           "duration_minutes": 1380,
-          "confidence_percent": 84.3,
+          "confidence_percent": 83.7,
           "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T18:00:00",
+          "start": "2026-12-18T12:00:00",
+          "end": "2026-12-18T14:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 71.0,
+          "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T23:00:00",
           "end": "2026-12-19T00:00:00",
-          "duration_minutes": 360,
-          "confidence_percent": 70.6,
+          "duration_minutes": 60,
+          "confidence_percent": 72.0,
           "confidence_label": "moderate confidence"
         }
       ],
       "current": {
         "time": "2026-12-17T06:00:00",
-        "temperature_c": 12.9,
+        "temperature_c": 13.1,
         "humidity": 80,
-        "wind_speed": 4.0,
-        "pressure": 1014.7,
+        "wind_speed": 4.6,
+        "pressure": 1014.8,
         "precipitation_probability": 0
       }
     },
@@ -126,50 +150,66 @@
         {
           "kind": "sunny",
           "start": "2026-12-17T00:00:00",
-          "end": "2026-12-18T04:00:00",
-          "duration_minutes": 1680,
-          "confidence_percent": 86.8,
+          "end": "2026-12-17T02:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 84.0,
           "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T05:00:00",
-          "end": "2026-12-18T11:00:00",
-          "duration_minutes": 360,
-          "confidence_percent": 72.5,
+          "start": "2026-12-17T03:00:00",
+          "end": "2026-12-18T00:00:00",
+          "duration_minutes": 1260,
+          "confidence_percent": 92.3,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T01:00:00",
+          "end": "2026-12-18T03:00:00",
+          "duration_minutes": 120,
+          "confidence_percent": 73.0,
           "confidence_label": "moderate confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T13:00:00",
-          "end": "2026-12-18T14:00:00",
+          "start": "2026-12-18T04:00:00",
+          "end": "2026-12-18T07:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 79.7,
+          "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T12:00:00",
+          "end": "2026-12-18T13:00:00",
           "duration_minutes": 60,
-          "confidence_percent": 71.0,
+          "confidence_percent": 78.0,
           "confidence_label": "moderate confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T15:00:00",
-          "end": "2026-12-18T16:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 70.0,
+          "start": "2026-12-18T14:00:00",
+          "end": "2026-12-18T17:00:00",
+          "duration_minutes": 180,
+          "confidence_percent": 70.7,
           "confidence_label": "moderate confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T17:00:00",
+          "start": "2026-12-18T21:00:00",
           "end": "2026-12-19T00:00:00",
-          "duration_minutes": 420,
-          "confidence_percent": 75.8,
-          "confidence_label": "moderate confidence"
+          "duration_minutes": 180,
+          "confidence_percent": 85.4,
+          "confidence_label": "high confidence"
         }
       ],
       "current": {
         "time": "2026-12-17T06:00:00",
-        "temperature_c": 10.6,
-        "humidity": 81,
-        "wind_speed": 6.0,
-        "pressure": 1012.1,
+        "temperature_c": 11.0,
+        "humidity": 80,
+        "wind_speed": 7.0,
+        "pressure": 1012.2,
         "precipitation_probability": 0
       }
     },
@@ -183,50 +223,58 @@
         {
           "kind": "sunny",
           "start": "2026-12-17T00:00:00",
-          "end": "2026-12-17T07:00:00",
-          "duration_minutes": 420,
-          "confidence_percent": 87.9,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-17T11:00:00",
-          "end": "2026-12-17T12:00:00",
-          "duration_minutes": 60,
-          "confidence_percent": 90.0,
-          "confidence_label": "high confidence"
-        },
-        {
-          "kind": "sunny",
-          "start": "2026-12-17T15:00:00",
-          "end": "2026-12-17T23:00:00",
+          "end": "2026-12-17T08:00:00",
           "duration_minutes": 480,
-          "confidence_percent": 76.4,
-          "confidence_label": "moderate confidence"
+          "confidence_percent": 95.0,
+          "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T13:00:00",
-          "end": "2026-12-18T16:00:00",
-          "duration_minutes": 180,
-          "confidence_percent": 73.9,
-          "confidence_label": "moderate confidence"
+          "start": "2026-12-17T13:00:00",
+          "end": "2026-12-17T20:00:00",
+          "duration_minutes": 420,
+          "confidence_percent": 86.8,
+          "confidence_label": "high confidence"
         },
         {
           "kind": "sunny",
-          "start": "2026-12-18T19:00:00",
-          "end": "2026-12-18T20:00:00",
+          "start": "2026-12-17T21:00:00",
+          "end": "2026-12-17T22:00:00",
           "duration_minutes": 60,
-          "confidence_percent": 70.0,
+          "confidence_percent": 80.0,
+          "confidence_label": "high confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-17T23:00:00",
+          "end": "2026-12-18T00:00:00",
+          "duration_minutes": 60,
+          "confidence_percent": 74.0,
+          "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T14:00:00",
+          "end": "2026-12-18T15:00:00",
+          "duration_minutes": 60,
+          "confidence_percent": 74.0,
+          "confidence_label": "moderate confidence"
+        },
+        {
+          "kind": "sunny",
+          "start": "2026-12-18T23:00:00",
+          "end": "2026-12-19T00:00:00",
+          "duration_minutes": 60,
+          "confidence_percent": 73.0,
           "confidence_label": "moderate confidence"
         }
       ],
       "current": {
         "time": "2026-12-17T06:00:00",
-        "temperature_c": 12.1,
-        "humidity": 82,
-        "wind_speed": 6.1,
-        "pressure": 1010.2,
+        "temperature_c": 12.5,
+        "humidity": 80,
+        "wind_speed": 6.3,
+        "pressure": 1010.3,
         "precipitation_probability": 0
       }
     }
