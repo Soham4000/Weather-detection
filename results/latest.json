@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:01:11.616438",
+  "generated_at": "2026-12-17T23:05:36.273216",
   "cities": [
     {
       "name": "Durgapur",
@@ -283,7 +283,7 @@
         "humidity": 80,
         "wind_speed": 10.2,
         "pressure": 1008.6,
-        "precipitation_probability": 11
+        "precipitation_probability": 3
       }
     }
   ]
