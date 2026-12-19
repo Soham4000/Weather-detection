@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:25:37.133564",
+  "generated_at": "2026-12-19T13:31:05.182971",
   "cities": [
     {
       "name": "Durgapur",
@@ -66,11 +66,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T18:00:00",
-        "temperature_c": 16.3,
-        "humidity": 64,
-        "wind_speed": 5.7,
-        "pressure": 1006.2,
+        "time": "2026-12-19T19:00:00",
+        "temperature_c": 16.1,
+        "humidity": 65,
+        "wind_speed": 5.8,
+        "pressure": 1006.3,
         "precipitation_probability": 0
       }
     },
@@ -123,11 +123,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T18:00:00",
-        "temperature_c": 16.4,
+        "time": "2026-12-19T19:00:00",
+        "temperature_c": 16.2,
         "humidity": 55,
-        "wind_speed": 7.7,
-        "pressure": 1004.8,
+        "wind_speed": 8.1,
+        "pressure": 1004.9,
         "precipitation_probability": 0
       }
     },
@@ -180,11 +180,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T18:00:00",
-        "temperature_c": 17.4,
-        "humidity": 71,
-        "wind_speed": 3.6,
-        "pressure": 1017.1,
+        "time": "2026-12-19T19:00:00",
+        "temperature_c": 17.2,
+        "humidity": 72,
+        "wind_speed": 4.0,
+        "pressure": 1017.2,
         "precipitation_probability": 0
       }
     },
@@ -253,11 +253,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T18:00:00",
-        "temperature_c": 16.2,
-        "humidity": 64,
-        "wind_speed": 4.0,
-        "pressure": 1014.6,
+        "time": "2026-12-19T19:00:00",
+        "temperature_c": 15.9,
+        "humidity": 65,
+        "wind_speed": 4.4,
+        "pressure": 1014.7,
         "precipitation_probability": 0
       }
     },
@@ -294,11 +294,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T18:00:00",
-        "temperature_c": 16.4,
-        "humidity": 61,
-        "wind_speed": 6.8,
-        "pressure": 1012.9,
+        "time": "2026-12-19T19:00:00",
+        "temperature_c": 16.2,
+        "humidity": 62,
+        "wind_speed": 7.0,
+        "pressure": 1013.0,
         "precipitation_probability": 0
       }
     }
