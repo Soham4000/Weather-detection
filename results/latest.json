@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:25:33.645465",
+  "generated_at": "2026-12-19T06:31:11.274941",
   "cities": [
     {
       "name": "Durgapur",
@@ -42,11 +42,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T11:00:00",
-        "temperature_c": 20.6,
-        "humidity": 36,
+        "time": "2026-12-19T12:00:00",
+        "temperature_c": 20.8,
+        "humidity": 35,
         "wind_speed": 9.4,
-        "pressure": 1007.7,
+        "pressure": 1007.3,
         "precipitation_probability": 0
       }
     },
@@ -99,11 +99,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T11:00:00",
-        "temperature_c": 20.6,
-        "humidity": 38,
+        "time": "2026-12-19T12:00:00",
+        "temperature_c": 20.8,
+        "humidity": 37,
         "wind_speed": 10.6,
-        "pressure": 1006.4,
+        "pressure": 1006.0,
         "precipitation_probability": 0
       }
     },
@@ -140,11 +140,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T11:00:00",
-        "temperature_c": 20.5,
-        "humidity": 53,
+        "time": "2026-12-19T12:00:00",
+        "temperature_c": 20.7,
+        "humidity": 52,
         "wind_speed": 9.3,
-        "pressure": 1018.3,
+        "pressure": 1017.9,
         "precipitation_probability": 0
       }
     },
@@ -173,11 +173,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T11:00:00",
-        "temperature_c": 21.3,
-        "humidity": 43,
-        "wind_speed": 9.3,
-        "pressure": 1015.9,
+        "time": "2026-12-19T12:00:00",
+        "temperature_c": 21.5,
+        "humidity": 42,
+        "wind_speed": 9.6,
+        "pressure": 1015.5,
         "precipitation_probability": 0
       }
     },
@@ -214,11 +214,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-19T11:00:00",
-        "temperature_c": 21.7,
-        "humidity": 42,
-        "wind_speed": 13.0,
-        "pressure": 1014.0,
+        "time": "2026-12-19T12:00:00",
+        "temperature_c": 21.8,
+        "humidity": 41,
+        "wind_speed": 13.2,
+        "pressure": 1013.6,
         "precipitation_probability": 0
       }
     }
