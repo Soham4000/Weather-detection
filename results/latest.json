@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:25:46.594510",
+  "generated_at": "2026-12-21T08:31:14.922496",
   "cities": [
     {
       "name": "Durgapur",
@@ -9,11 +9,11 @@
       "rain_windows": [],
       "sunny_windows": [],
       "current": {
-        "time": "2026-12-21T13:00:00",
+        "time": "2026-12-21T14:00:00",
         "temperature_c": 22.6,
         "humidity": 45,
-        "wind_speed": 4.6,
-        "pressure": 1002.8,
+        "wind_speed": 4.4,
+        "pressure": 1002.5,
         "precipitation_probability": 0
       }
     },
@@ -34,11 +34,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-21T13:00:00",
-        "temperature_c": 22.5,
-        "humidity": 45,
+        "time": "2026-12-21T14:00:00",
+        "temperature_c": 22.6,
+        "humidity": 44,
         "wind_speed": 5.3,
-        "pressure": 1001.6,
+        "pressure": 1001.3,
         "precipitation_probability": 0
       }
     },
@@ -75,11 +75,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-21T13:00:00",
+        "time": "2026-12-21T14:00:00",
         "temperature_c": 22.6,
-        "humidity": 52,
-        "wind_speed": 5.8,
-        "pressure": 1013.6,
+        "humidity": 51,
+        "wind_speed": 5.9,
+        "pressure": 1013.3,
         "precipitation_probability": 0
       }
     },
@@ -91,11 +91,11 @@
       "rain_windows": [],
       "sunny_windows": [],
       "current": {
-        "time": "2026-12-21T13:00:00",
+        "time": "2026-12-21T14:00:00",
         "temperature_c": 23.5,
         "humidity": 43,
-        "wind_speed": 5.6,
-        "pressure": 1011.0,
+        "wind_speed": 5.8,
+        "pressure": 1010.7,
         "precipitation_probability": 0
       }
     },
@@ -116,11 +116,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-21T13:00:00",
+        "time": "2026-12-21T14:00:00",
         "temperature_c": 22.5,
         "humidity": 46,
-        "wind_speed": 8.4,
-        "pressure": 1009.3,
+        "wind_speed": 8.6,
+        "pressure": 1009.0,
         "precipitation_probability": 0
       }
     }
