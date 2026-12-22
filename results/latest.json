@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T03:10:45.932741",
+  "generated_at": "2026-12-22T03:16:04.595142",
   "cities": [
     {
       "name": "Durgapur",
@@ -10,10 +10,10 @@
       "sunny_windows": [],
       "current": {
         "time": "2026-12-22T08:00:00",
-        "temperature_c": 15.7,
-        "humidity": 78,
-        "wind_speed": 5.7,
-        "pressure": 1005.1,
+        "temperature_c": 16.3,
+        "humidity": 75,
+        "wind_speed": 5.5,
+        "pressure": 1005.2,
         "precipitation_probability": 0
       }
     },
@@ -26,10 +26,10 @@
       "sunny_windows": [],
       "current": {
         "time": "2026-12-22T08:00:00",
-        "temperature_c": 15.4,
-        "humidity": 78,
-        "wind_speed": 5.7,
-        "pressure": 1003.8,
+        "temperature_c": 16.0,
+        "humidity": 75,
+        "wind_speed": 5.8,
+        "pressure": 1003.9,
         "precipitation_probability": 0
       }
     },
@@ -59,10 +59,10 @@
       ],
       "current": {
         "time": "2026-12-22T08:00:00",
-        "temperature_c": 16.5,
-        "humidity": 77,
-        "wind_speed": 4.1,
-        "pressure": 1016.2,
+        "temperature_c": 17.0,
+        "humidity": 76,
+        "wind_speed": 3.9,
+        "pressure": 1016.3,
         "precipitation_probability": 0
       }
     },
@@ -84,10 +84,10 @@
       ],
       "current": {
         "time": "2026-12-22T08:00:00",
-        "temperature_c": 16.9,
-        "humidity": 71,
+        "temperature_c": 17.6,
+        "humidity": 69,
         "wind_speed": 6.0,
-        "pressure": 1013.5,
+        "pressure": 1013.6,
         "precipitation_probability": 0
       }
     },
@@ -117,10 +117,10 @@
       ],
       "current": {
         "time": "2026-12-22T08:00:00",
-        "temperature_c": 16.9,
-        "humidity": 70,
-        "wind_speed": 6.0,
-        "pressure": 1011.9,
+        "temperature_c": 17.6,
+        "humidity": 68,
+        "wind_speed": 5.8,
+        "pressure": 1012.0,
         "precipitation_probability": 0
       }
     }
