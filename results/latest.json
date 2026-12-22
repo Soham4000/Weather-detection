@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:10:53.496171",
+  "generated_at": "2026-12-22T10:15:53.747939",
   "cities": [
     {
       "name": "Durgapur",
@@ -10,10 +10,10 @@
       "sunny_windows": [],
       "current": {
         "time": "2026-12-22T15:00:00",
-        "temperature_c": 21.9,
-        "humidity": 45,
-        "wind_speed": 2.7,
-        "pressure": 1001.3,
+        "temperature_c": 21.6,
+        "humidity": 48,
+        "wind_speed": 2.3,
+        "pressure": 1001.4,
         "precipitation_probability": 0
       }
     },
@@ -26,10 +26,10 @@
       "sunny_windows": [],
       "current": {
         "time": "2026-12-22T15:00:00",
-        "temperature_c": 21.9,
-        "humidity": 47,
-        "wind_speed": 4.7,
-        "pressure": 999.9,
+        "temperature_c": 21.6,
+        "humidity": 49,
+        "wind_speed": 4.2,
+        "pressure": 1000.0,
         "precipitation_probability": 0
       }
     },
@@ -67,10 +67,10 @@
       ],
       "current": {
         "time": "2026-12-22T15:00:00",
-        "temperature_c": 22.7,
-        "humidity": 53,
-        "wind_speed": 2.2,
-        "pressure": 1012.2,
+        "temperature_c": 22.5,
+        "humidity": 55,
+        "wind_speed": 1.8,
+        "pressure": 1012.3,
         "precipitation_probability": 0
       }
     },
@@ -92,10 +92,10 @@
       ],
       "current": {
         "time": "2026-12-22T15:00:00",
-        "temperature_c": 22.9,
-        "humidity": 47,
-        "wind_speed": 4.4,
-        "pressure": 1009.5,
+        "temperature_c": 22.5,
+        "humidity": 50,
+        "wind_speed": 4.3,
+        "pressure": 1009.6,
         "precipitation_probability": 0
       }
     },
@@ -117,10 +117,10 @@
       ],
       "current": {
         "time": "2026-12-22T15:00:00",
-        "temperature_c": 23.1,
-        "humidity": 49,
-        "wind_speed": 4.9,
-        "pressure": 1007.8,
+        "temperature_c": 22.8,
+        "humidity": 52,
+        "wind_speed": 4.2,
+        "pressure": 1007.9,
         "precipitation_probability": 0
       }
     }
