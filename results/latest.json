@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:01:32.701933",
+  "generated_at": "2026-12-22T02:05:35.641943",
   "cities": [
     {
       "name": "Durgapur",
@@ -118,7 +118,7 @@
       ],
       "current": {
         "time": "2026-12-22T07:00:00",
-        "temperature_c": 14.3,
+        "temperature_c": 14.2,
         "humidity": 78,
         "wind_speed": 8.4,
         "pressure": 1010.9,
