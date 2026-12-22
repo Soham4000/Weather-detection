@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T08:25:36.753726",
+  "generated_at": "2026-12-22T08:31:03.174314",
   "cities": [
     {
       "name": "Durgapur",
@@ -9,10 +9,10 @@
       "rain_windows": [],
       "sunny_windows": [],
       "current": {
-        "time": "2026-12-22T13:00:00",
+        "time": "2026-12-22T14:00:00",
         "temperature_c": 22.3,
         "humidity": 46,
-        "wind_speed": 3.4,
+        "wind_speed": 3.3,
         "pressure": 1001.3,
         "precipitation_probability": 0
       }
@@ -25,10 +25,10 @@
       "rain_windows": [],
       "sunny_windows": [],
       "current": {
-        "time": "2026-12-22T13:00:00",
-        "temperature_c": 22.3,
+        "time": "2026-12-22T14:00:00",
+        "temperature_c": 22.4,
         "humidity": 46,
-        "wind_speed": 4.4,
+        "wind_speed": 4.5,
         "pressure": 999.9,
         "precipitation_probability": 0
       }
@@ -58,11 +58,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-22T13:00:00",
-        "temperature_c": 23.0,
+        "time": "2026-12-22T14:00:00",
+        "temperature_c": 23.1,
         "humidity": 50,
-        "wind_speed": 1.9,
-        "pressure": 1012.3,
+        "wind_speed": 1.6,
+        "pressure": 1012.2,
         "precipitation_probability": 0
       }
     },
@@ -83,11 +83,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-22T13:00:00",
+        "time": "2026-12-22T14:00:00",
         "temperature_c": 23.6,
         "humidity": 45,
-        "wind_speed": 4.4,
-        "pressure": 1009.5,
+        "wind_speed": 4.6,
+        "pressure": 1009.4,
         "precipitation_probability": 0
       }
     },
@@ -116,11 +116,11 @@
         }
       ],
       "current": {
-        "time": "2026-12-22T13:00:00",
+        "time": "2026-12-22T14:00:00",
         "temperature_c": 23.8,
-        "humidity": 46,
-        "wind_speed": 6.5,
-        "pressure": 1008.0,
+        "humidity": 47,
+        "wind_speed": 6.3,
+        "pressure": 1007.9,
         "precipitation_probability": 0
       }
     }
